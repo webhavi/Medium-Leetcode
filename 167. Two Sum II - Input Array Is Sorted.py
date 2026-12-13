@@ -5,7 +5,7 @@ class Solution(object):
         j = len(numbers) - 1
 
         while i < j:
-            total = numbers[i] + numbers[j]
+            total = numbers[i] + numbers[j] 
             if total == target:
                 return(i+1, j+1)
 
