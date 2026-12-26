@@ -1,6 +1,6 @@
 class Solution:
     def longestConsecutive(self, nums: list[int]) -> int:
-
+ 
         if not  nums:
             return 0
     #nums = [ 100 , 4 , 200, 1 , 3 ,  2  ]
