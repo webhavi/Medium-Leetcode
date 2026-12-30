@@ -5,6 +5,6 @@ class Solution:
     result = []
     for num in nums:
       sum += num
-      result.append(sum)
+      result.append(sum) 
     return result
    
